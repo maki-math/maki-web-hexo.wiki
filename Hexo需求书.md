@@ -8,6 +8,11 @@
 
 # Markdown目录结构
 首页markdown位于根目录。每个课程建立一个子文件夹，其中每个页面对应一个markdown文件。该文件夹中额外放置一个markdown记录课程导航组件。
+示例目录：
+* index.md
+  * algebra_course
+    * lecture1.md
+    * nav.md
 
 ### 2021/6/24
 * 建立目录。
