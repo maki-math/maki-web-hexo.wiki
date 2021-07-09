@@ -13,6 +13,11 @@
   * algebra_course
     * lecture1.md
     * nav.md
+# 术语表
+- **Lecture** 指的是一节课。
+- **Course** 指的是一个课程，包含多个lectures。
+- **config** 指的是配置导航栏的文件。
+
 
 ### 2021/6/24
 - [x] 建立目录。
@@ -20,4 +25,5 @@
 
 ### 2021/0/9
 - [ ] config设计
-- [ ] config生成页面
+- [ ] 首页config
+- [ ] config生成课程页面
