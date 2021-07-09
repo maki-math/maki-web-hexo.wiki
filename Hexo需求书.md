@@ -50,6 +50,6 @@ source
 - [x] 首页模板、课程导航组件模板草稿。仅实现循环渲染文字，不需要任何格式。（见markdown规范）
 
 ### 2021/7/9
-- [ ] config设计
-- [ ] 首页config
+- [x] config设计
+- [x] config生成首页
 - [ ] config生成课程页面
