@@ -52,4 +52,4 @@ source
 ### 2021/7/9
 - [x] config设计
 - [x] config生成首页
-- [-] config生成课程页面
+- [ ] config生成课程页面
